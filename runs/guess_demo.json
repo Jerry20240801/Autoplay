@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "actions": [
+    "9",
+    "2"
+  ],
+  "states": [
+    {
+      "step_count": 1,
+      "done": false,
+      "raw": {
+        "secret": 2,
+        "guesses": [
+          9
+        ],
+        "last_feedback": "too_high"
+      }
+    },
+    {
+      "step_count": 2,
+      "done": true,
+      "raw": {
+        "secret": 2,
+        "guesses": [
+          9,
+          2
+        ],
+        "last_feedback": "hit"
+      }
+    }
+  ],
+  "infos": [
+    {
+      "action": "9",
+      "moved": false,
+      "pushed": false
+    },
+    {
+      "action": "2",
+      "moved": false,
+      "pushed": false
+    }
+  ],
+  "initial_state": {
+    "step_count": 0,
+    "done": false,
+    "raw": {
+      "secret": 2,
+      "guesses": [],
+      "last_feedback": null
+    }
+  },
+  "meta": {
+    "status": "solved",
+    "done": true,
+    "steps": 2,
+    "max_steps": 200,
+    "policy": "seeded-random",
+    "host": "guess"
+  }
+}

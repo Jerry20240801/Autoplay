@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# uv 本地缓存（uv.lock 仍纳入源码）
+.uv-cache/
+
+# Cloud 部署时从 uv.lock 临时生成的导出物（见 docs/DEPLOY.md），不纳入源码
+requirements.txt
+
+# 本地参考项目（不纳入交付/提交）
+openexample/
+
+# Streamlit
+.streamlit/
+
+# 验证/测试临时产物
+.apptest-temp/
+runs/_regression_tmp/
+runs/tmp*/
+runs/*_suspect.json
+
+# OS / 日志
+.DS_Store
+Thumbs.db
+*.log

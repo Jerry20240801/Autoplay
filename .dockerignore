@@ -1,0 +1,37 @@
+# 构建上下文裁剪：镜像只需
+#   pyproject.toml / uv.lock / app.py / hosts.py / llm_policy.py / agent/ / game/ / .streamlit/config.toml
+.venv/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# 依赖缓存
+.uv-cache/
+
+# 验证与测试产物
+.apptest-temp/
+**/.apptest-temp/
+runs/
+tests/
+scripts/
+
+# 文档与评审记录
+docs/
+CODE_REVIEW.md
+CONTEXT.md
+README.md
+.github/
+
+# 本地参考项目（不进入构建上下文）
+openexample/
+
+# 版本控制与本地环境
+.git/
+.gitignore
+.streamlit/*
+!.streamlit/config.toml
+*.log
+**/*.log
+.DS_Store
+Thumbs.db
